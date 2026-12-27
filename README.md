@@ -11,6 +11,8 @@ It reads subtitles silently in the background, automatically detects difficult w
 - **Floating Top-Right Overlay:** Semi-transparent meaning card stays pinned over the video in both windowed and fullscreen modes.
 - **Dual-Audio Support:** Automatically detects and switches to the English audio track on dual-audio movies.
 - **Local SQLite Caching:** Saves looked-up words in `vocab.db` so repeated words load instantly with zero extra API calls.
+  <img width="1913" height="900" alt="Screenshot 2026-12-27 165507" src="https://github.com/user-attachments/assets/77200dff-1172-407e-aa53-fcba889c62ec" />
+
 
 ## Tech Stack
 - **UI & Media Engine:** Python 3.12, PyQt6 (`QMediaPlayer`, `QVideoWidget`, `QThread`)
