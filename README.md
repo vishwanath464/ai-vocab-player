@@ -15,7 +15,9 @@ It reads subtitles silently in the background, automatically detects difficult w
 <img width="1920" height="1080" alt="Screenshot (1534)" src="https://github.com/user-attachments/assets/c4766e7f-746e-4a92-90c1-8a60c2f24928" />
 <img width="1920" height="1080" alt="Screenshot (1537)" src="https://github.com/user-attachments/assets/aff2f054-cc22-4f77-b5a1-ccf4d1da1dc8" />
 <img width="1920" height="1080" alt="Screenshot (1539)" src="https://github.com/user-attachments/assets/0e1e8da3-30b8-472d-be67-cd099f4d4c36" />
-<img width="1920" height="1080" alt="Screenshot (1539)" src="https://github.com/user-attachments/assets/1164aca6-19ff-4967-9e90-7928620c76c3" />
+<img width="1920" height="1080" alt="Screenshot (1541)" src="https://github.com/user-attachments/assets/79c3377f-e379-4a0f-a4d8-a7df772ce05d" />
+
+
 
 
 
