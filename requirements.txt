@@ -1,0 +1,11 @@
+@"
+PyQt6
+pysrt
+wordfreq
+google-genai
+python-dotenv
+imageio-ffmpeg
+"@ | Set-Content requirements.txt
+
+git init
+git status
