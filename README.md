@@ -11,7 +11,12 @@ It reads subtitles silently in the background, automatically detects difficult w
 - **Floating Top-Right Overlay:** Semi-transparent meaning card stays pinned over the video in both windowed and fullscreen modes.
 - **Dual-Audio Support:** Automatically detects and switches to the English audio track on dual-audio movies.
 - **Local SQLite Caching:** Saves looked-up words in `vocab.db` so repeated words load instantly with zero extra API calls.
-  <img width="1913" height="900" alt="Screenshot 2026-12-27 165507" src="https://github.com/user-attachments/assets/77200dff-1172-407e-aa53-fcba889c62ec" />
+ ##screenshots
+<img width="1920" height="1080" alt="Screenshot (1534)" src="https://github.com/user-attachments/assets/c4766e7f-746e-4a92-90c1-8a60c2f24928" />
+<img width="1920" height="1080" alt="Screenshot (1537)" src="https://github.com/user-attachments/assets/aff2f054-cc22-4f77-b5a1-ccf4d1da1dc8" />
+<img width="1920" height="1080" alt="Screenshot (1539)" src="https://github.com/user-attachments/assets/0e1e8da3-30b8-472d-be67-cd099f4d4c36" />
+<img width="1920" height="1080" alt="Screenshot (1539)" src="https://github.com/user-attachments/assets/1164aca6-19ff-4967-9e90-7928620c76c3" />
+
 
 
 ## Tech Stack
